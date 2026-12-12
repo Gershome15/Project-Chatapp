@@ -42,7 +42,7 @@ You run **two servers** in development: the backend on `:8080` and the Vite dev 
 
 ---
 
-## 3. Run the backend Gershome
+## 3. Run the backend (Gershome)
 
 ### Option A — Eclipse
 1. **File → Import… → Maven → Existing Maven Projects**.
@@ -60,7 +60,7 @@ Leave the backend running.
 
 ---
 
-## 4. Run the frontend Prasanna
+## 4. Run the frontend (Prasanna)
 
 In a **second** terminal:
 ```bash
@@ -75,54 +75,8 @@ To test real-time chat, open a **second** browser tab to the same URL, join with
 
 ---
 
-## 5. GitHub collaboration — step by step
 
-Backend lives in `backend/`, frontend in `frontend/`, so the two members almost never touch the same files.
-
-### One-time setup (either member)
-```bash
-cd chat-app
-git init
-git add .
-git commit -m "Initial project scaffold"
-git branch -M main
-git remote add origin https://github.com/<owner>/<repo>.git
-git push -u origin main
-```
-On GitHub → **Settings → Collaborators** → add the second member.
-
-### Daily workflow (both members)
-```bash
-git checkout main
-git pull origin main                      # start from latest
-
-git checkout -b feature/backend-typing     # Gershome example
-# or
-git checkout -b feature/frontend-sidebar   # Prasanna example
-
-# ...do your work...
-git add .
-git commit -m "Describe what you changed"
-git push -u origin feature/backend-typing
-```
-
-### Merge via Pull Request
-1. Open a **Pull Request** from your branch into `main` on GitHub.
-2. Teammate reviews + approves.
-3. **Merge**, then delete the branch.
-4. Both run `git checkout main && git pull origin main`.
-
-### Merge conflict
-```bash
-git pull origin main        # markers appear if two edits overlap
-# edit the file, remove <<<<< ===== >>>>> markers, keep the right lines
-git add <file> && git commit && git push
-```
-> The only truly shared thing is the **event contract** in `WORKPLAN.md`. Change it together, never alone.
-
----
-
-## 6. Troubleshooting
+## 5. Troubleshooting
 
 | Problem | Fix |
 |---|---|
