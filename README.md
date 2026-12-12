@@ -29,8 +29,6 @@ chat-app/
 │       ├── useChat.js                # WebSocket hook
 │       └── styles.css
 ├── README.md
-├── WORKPLAN.md
-├── MANUAL.md
 └── .gitignore
 ```
 
@@ -67,7 +65,7 @@ Leave the backend running.
 In a **second** terminal:
 ```bash
 cd chat-app/frontend
-npm install        # first time only
+npm install       
 npm run dev
 ```
 Vite prints a URL (default **http://localhost:5173**). Open it in your browser.
