@@ -5,7 +5,7 @@ A multi-room, real-time chat app.
 **Frontend:** React + Vite (npm).
 
 > Team of 2. Work split = backend vs frontend — see [`WORKPLAN.md`](WORKPLAN.md).
-> How to use the running app — see [`MANUAL.md`](MANUAL.md).
+
 
 ---
 
