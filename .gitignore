@@ -1,0 +1,23 @@
+# ===== Backend (Java / Maven / Eclipse) =====
+backend/target/
+*.class
+backend/chat.db
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# ===== Frontend (Node / Vite) =====
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
