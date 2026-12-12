@@ -4,9 +4,6 @@ A multi-room, real-time chat app.
 **Backend:** Java / Spring Boot 3 + WebSocket + SQLite (run in Eclipse).
 **Frontend:** React + Vite (npm).
 
-> Team of 2. Work split = backend vs frontend — see [`WORKPLAN.md`](WORKPLAN.md).
-
-
 ---
 
 ## 1. Project structure
